@@ -1,0 +1,81 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+}
+body {
+    background-color: darkgray;
+    text-align: center;
+    color: aliceblue;
+    padding: 10px;
+    margin: 5cm;
+    
+
+}
+
+.head{
+    background-color: blanchedalmond;
+    color: brown;
+    padding: 10px;
+    margin: 5px;
+}
+
+div {
+    width: 500px;
+    height: fit-content;
+    display: flex;
+    border: 10cm;
+    margin: 5cm;
+
+ 
+}
+.intro{
+    padding: 10px;
+    border: 10cm;
+    margin: 5px;
+    color: azure;
+}
+main{
+    margin: 10px;
+    text-align: justify;
+    flex-direction: column;
+    padding: 8px;
+    font-size: large;
+    display: flex;
+}
+body{
+    background-color: white;
+    color: black;
+    font-family: Arial;
+    text-align: center;
+    margin-top: 100px;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+/* Dark Mode Style */
+
+.dark-mode{
+    background-color: #121212;
+    color: white;
+}
+#subscribeBtn{
+    background-color:red;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#subscribeBtn.subscribed{
+    background-color:gray;
+}
+
